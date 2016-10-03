@@ -6,9 +6,9 @@ jmxf is an open source Java library. It provides an API to decode MXF video file
 
 ## Documentation
 
-The JavaDoc for the Api can be browsed online from the svn trunk : http://jmxf.googlecode.com/svn/trunk/apidocs/index.html
+The JavaDoc for the Api can be found in the github repository : https://github.com/kaldrill/jmxf/tree/master/apidocs
 
-LibraryPresentation is a wiki page that can help you have a global view of the API.
+<LibraryPresentation> is a wiki page that can help you have a global view of the API.
 
 ## License
 
